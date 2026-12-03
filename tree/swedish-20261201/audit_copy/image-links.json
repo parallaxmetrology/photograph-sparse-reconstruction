@@ -1,0 +1,488 @@
+[
+  {
+    "library_id": "0571",
+    "archive_filename": "RILEMSpallingLibrary_Sample0571.jpg.png",
+    "report_page": 83,
+    "rmse_64px": 0.4959963405022931,
+    "runner_up_rmse": 35.124988415626795,
+    "report_image": "page-83-image-0.jpg",
+    "caption_text": " \n83 \n \nFigure C.5 Specimen A, RWS after test.  \n \n1\n4\n7\n10\n13\n16\n19\n22\nS1\n0\n50\n100\n150\n200\n250\n300\nSpalling depth [ mm ]\nsize  1700 x 1200 x 300 mm 3\nSpalling profile\nSpecimen A, RWS\n250-300\n200-250\n150-200\n100-150\n50-100\n0-50\n \nFigure C.6 Spalling measurements on specimen A, RWS. \n \n "
+  },
+  {
+    "library_id": "0572",
+    "archive_filename": "RILEMSpallingLibrary_Sample0572.jpg.png",
+    "report_page": 86,
+    "rmse_64px": 0.49311668243935936,
+    "runner_up_rmse": 36.710365842449164,
+    "report_image": "page-86-image-0.jpg",
+    "caption_text": " \n86 \n \nFigure C.10 Specimen B, RWS after test.  \n1\n4\n7\n10\n13\n16\n19\nS1\n0\n50\n100\n150\n200\n250\n300\nSpalling depth [ mm ]\nsize  1700 x 1200 x 300 mm 3\nSpalling profile\nSpecimen B, RWS\n250-300\n200-250\n150-200\n100-150\n50-100\n0-50\n \nFigure C.11 Spalling measurements on specimen B, RWS. \n \n "
+  },
+  {
+    "library_id": "0575",
+    "archive_filename": "RILEMSpallingLibrary_Sample0575.jpg.png",
+    "report_page": 89,
+    "rmse_64px": 2.083775994638899,
+    "runner_up_rmse": 35.053399322126495,
+    "report_image": "page-89-image-0.jpg",
+    "caption_text": " \n89 \nSpecimen E RWS\nPressure\n0\n0,1\n0,2\n0,3\n0,4\n0,5\n0,6\n0,7\n0,8\n0,9\n1\n0 5 10 15 20 25 30\nTime [min]\nPressure [MPa]\nE  5 mm RWS                      \nE 10 mm RWS                     \nE 15 mm RWS                     \nE 20 mm RWS                     \n \nFigure C.15 Measured internal pressure, specimen E, RWS.  \n \nFigure C.16 Specimen E, RWS after test.  "
+  },
+  {
+    "library_id": "0576",
+    "archive_filename": "RILEMSpallingLibrary_Sample0576.jpg.png",
+    "report_page": 93,
+    "rmse_64px": 2.2585557816334756,
+    "runner_up_rmse": 41.238130591887185,
+    "report_image": "page-93-image-0.jpg",
+    "caption_text": " \n93 \nSpecimen F RWS\nPressure\n0\n0,1\n0,2\n0,3\n0,4\n0,5\n0,6\n0,7\n0,8\n0,9\n1\n0 5 10 15 20 25 30\nTime [min]\nPressure [MPa]\nF 5 mm RWS                        \nF 10 mm RWS                      \nF 20 mm RWS                      \n \nFigure C.21 Measured internal pressure, specimen F, RWS.  \n \nFigure C.22 Specimen F, RWS after test.  "
+  },
+  {
+    "library_id": "0579",
+    "archive_filename": "RILEMSpallingLibrary_Sample0579.jpg.png",
+    "report_page": 96,
+    "rmse_64px": 1.6809285628286925,
+    "runner_up_rmse": 44.86666444170995,
+    "report_image": "page-96-image-0.jpg",
+    "caption_text": " \n96 \nSpecimen I and J, RWS\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 5 10 15 20 25 30\nTime [min]\nChange [%]\nI and J b RWS\nI and J b RWS\n \nFigure C.26 Change in load level in post stressing bars on two depths, specimen I, \nRWS. Specimen I and J were connected in a pair during the fire test. \n \nFigure C.27 Specimen I, RWS after test.  "
+  },
+  {
+    "library_id": "0580",
+    "archive_filename": "RILEMSpallingLibrary_Sample0580.jpg.png",
+    "report_page": 99,
+    "rmse_64px": 1.7240448744643124,
+    "runner_up_rmse": 35.0415037123391,
+    "report_image": "page-99-image-0.jpg",
+    "caption_text": " \n99 \nSpecimen I and J, RWS\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 5 10 15 20 25 30\nTime [min]\nChange [%]\nI and J b RWS\nI and J b RWS\n \nFigure C.31 Change in load level in post stressing bars on two depths, specimen J, \nRWS. Specimen I and J were connected in a pair during the fire test. \n \nFigure C.32 Specimen J, RWS after test.  "
+  },
+  {
+    "library_id": "0583",
+    "archive_filename": "RILEMSpallingLibrary_Sample0583.jpg.png",
+    "report_page": 103,
+    "rmse_64px": 1.8769521088056562,
+    "runner_up_rmse": 41.9190319650325,
+    "report_image": "page-103-image-0.jpg",
+    "caption_text": " \n103 \n \nFigure C.38 Specimen M, RWS after test.  \n1\n4\n7\n10\n13\n16\n19\n22\nS1\n0\n50\n100\n150\n200\n250\n300\nSpalling depth [ mm ]\nsize  1700 x 1200 x 300 mm 3\nSpalling profile\nSpecimen M, RWS\n250-300\n200-250\n150-200\n100-150\n50-100\n0-50\n \nFigure C.39 Spalling measurements on specimen M, RWS. \n \n "
+  },
+  {
+    "library_id": "0584",
+    "archive_filename": "RILEMSpallingLibrary_Sample0584.jpg.png",
+    "report_page": 106,
+    "rmse_64px": 1.8437279306588774,
+    "runner_up_rmse": 41.537811824865265,
+    "report_image": "page-106-image-0.jpg",
+    "caption_text": " \n106 \n \nFigure C.43 Specimen N, RWS after test.  \n1\n4\n7\n10\n13\n16\n19\n22\nS1\n0\n50\n100\n150\n200\n250\n300\nSpalling depth [ mm ]\nsize  1700 x 1200 x 300 mm 3\nSpalling profile\nSpecimen N, RWS\n250-300\n200-250\n150-200\n100-150\n50-100\n0-50\n \nFigure C.44 Spalling measurements on specimen N, RWS. \n \n \n "
+  },
+  {
+    "library_id": "0573",
+    "archive_filename": "RILEMSpallingLibrary_Sample0573.jpg.png",
+    "report_page": 109,
+    "rmse_64px": 1.2827100420918724,
+    "runner_up_rmse": 32.69987118508012,
+    "report_image": "page-109-image-0.jpg",
+    "caption_text": " \n109 \nSpecimen A STD\nPressure\n-0,2\n0\n0,2\n0,4\n0,6\n0,8\n1\n0 1 02 03 04 05 06 0\nTime [min]\nPressure [MPa]\nA 10 mm STD        \nA 15 mm STD        \nA 20 mm STD        \n \nFigure C.48 Measured internal pressure, specimen A, STD.  \n \n \nFigure C.49 Specimen A, STD after test.  \n "
+  },
+  {
+    "library_id": "0577",
+    "archive_filename": "RILEMSpallingLibrary_Sample0577.jpg.png",
+    "report_page": 113,
+    "rmse_64px": 0.4753014394395764,
+    "runner_up_rmse": 35.49790926942036,
+    "report_image": "page-113-image-0.jpg",
+    "caption_text": " \n113 \n \nFigure C.55 Specimen E, STD after test.  \n1\n4\n7\n10\n13\n16\n19\n22\nS1\n0\n50\n100\n150\n200\n250\n300\nSpalling depth [ mm ]\nsize  1700 x 1200 x 300 mm 3\nSpalling profile\nSpecimen E, STD\n250-300\n200-250\n150-200\n100-150\n50-100\n0-50\n \nFigure C.56 Spalling measurements on specimen E, STD. \n \n \n "
+  },
+  {
+    "library_id": "0578",
+    "archive_filename": "RILEMSpallingLibrary_Sample0578.jpg.png",
+    "report_page": 116,
+    "rmse_64px": 1.9874484073492322,
+    "runner_up_rmse": 36.42082371033889,
+    "report_image": "page-116-image-0.jpg",
+    "caption_text": " \n116 \nSpecimen F STD\nPressure\n0\n0,05\n0,1\n0,15\n0,2\n0,25\n0,3\n0,35\n0,4\n0 1 02 03 04 05 06 0\nTime [min]\nPressure [MPa]\nF 10 mm STD                       \n \nFigure C.60 Measured internal pressure, specimen F, STD.  \n \nFigure C.61 Specimen F, STD after test.  "
+  },
+  {
+    "library_id": "0581",
+    "archive_filename": "RILEMSpallingLibrary_Sample0581.jpg.png",
+    "report_page": 119,
+    "rmse_64px": 0.4513254496018736,
+    "runner_up_rmse": 34.22345263538526,
+    "report_image": "page-119-image-0.jpg",
+    "caption_text": " \n119 \nSpecimen F and I, STD\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nF and I b STD\nF and I b STD\nF and I b STD\nF and I a STD\n \nFigure C.65 Change in load level in post stressing bars on two depths, specimen I, \nSTD. Specimen F and I were connected in a pair during the fire test. \n \nFigure C.66 Specimen I, STD after test.  "
+  },
+  {
+    "library_id": "0585",
+    "archive_filename": "RILEMSpallingLibrary_Sample0585.jpg.png",
+    "report_page": 123,
+    "rmse_64px": 1.3327126647837484,
+    "runner_up_rmse": 35.37400962063285,
+    "report_image": "page-123-image-0.jpg",
+    "caption_text": " \n123 \n \nFigure C.72 Specimen M, STD after test.  \n1\n4\n7\n10\n13\n16\n19\n22\nS1\n0\n50\n100\n150\n200\n250\n300\nSpalling depth [ mm]\nsize  1700 x 1200 x 300 \nmm 3\nSpalling profile\nSpecimen M, STD\n250-300\n200-250\n150-200\n100-150\n50-100\n0-50\n \nFigure C.73 Spalling measurements on specimen M, STD. \n \n \n "
+  },
+  {
+    "library_id": "0586",
+    "archive_filename": "RILEMSpallingLibrary_Sample0586.jpg.png",
+    "report_page": 126,
+    "rmse_64px": 1.3281862730963856,
+    "runner_up_rmse": 37.386383874597314,
+    "report_image": "page-126-image-0.jpg",
+    "caption_text": " \n126 \n \nFigure C.77 Specimen N, STD after test.  \n1\n4\n7\n10\n13\n16\n19\n22\nS1\n0\n50\n100\n150\n200\n250\n300\nSpalling depth [ mm]\nsize  1700 x 1200 x 300 \nmm 3\nSpalling profile\nSpecimen N, STD\n250-300\n200-250\n150-200\n100-150\n50-100\n0-50\n \nFigure C.78 Spalling measurements on specimen N, STD. \n \n \n "
+  },
+  {
+    "library_id": "0587",
+    "archive_filename": "RILEMSpallingLibrary_Sample0587.jpg.png",
+    "report_page": 129,
+    "rmse_64px": 3.0632173904654563,
+    "runner_up_rmse": 40.40363366432839,
+    "report_image": "page-129-image-0.jpg",
+    "caption_text": " \n129 \nSpecimen A2\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nA2 a\nA2 b\nA2 a\nA2 b\nA2 am\nA2 bm\n \nFigure D.3 Change in load level in post stressing bars on two depths, specimen A2.  \n \n \nFigure D.4 Specimen A2 after test. The splitting in two halves occurred after the fire \ntest. \n "
+  },
+  {
+    "library_id": "0588",
+    "archive_filename": "RILEMSpallingLibrary_Sample0588.jpg.png",
+    "report_page": 134,
+    "rmse_64px": 2.955287457817485,
+    "runner_up_rmse": 34.27662770797691,
+    "report_image": "page-134-image-0.jpg",
+    "caption_text": " \n134 \n \nFigure D.10 Specimen A5 after test. \n \nTable D.4 Spalling measurements on specimen A5 \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0     0 20 26 22 15 7 0 \n 1/5 0 30 60 68 49 37 1 \n 2/5 3 36 66 81 57 44 2 \n 3/5 3 27 49 58 56 50 9 \n 4/5 0 24 28 29 28 31 7 \n1     0 3 4 1 1 0 0 \n        \nMean all  25 mm      \nMean inner 45 mm      \nMax in \ndiagram 81 mm      \n        \nMax measured  84 mm      \n \n "
+  },
+  {
+    "library_id": "0589",
+    "archive_filename": "RILEMSpallingLibrary_Sample0589.jpg.png",
+    "report_page": 138,
+    "rmse_64px": 1.3239825102696787,
+    "runner_up_rmse": 36.546543214968246,
+    "report_image": "page-138-image-0.jpg",
+    "caption_text": " \n138 \nSpecimen B1\nPressure\n-0,2\n0\n0,2\n0,4\n0,6\n0,8\n1\n0 1 02 03 04 05 06 0\nTime [min]\nPressure [MPa]\nB1 20 mm s\nB1 15 mm s\nB1 10 mm s\nB1 5 mm s\n \nFigure D.15 Measured internal pressure, specimen B1.  \n \nFigure D.16 Specimen B1 after test. \n "
+  },
+  {
+    "library_id": "0590",
+    "archive_filename": "RILEMSpallingLibrary_Sample0590.jpg.png",
+    "report_page": 142,
+    "rmse_64px": 3.725047189298412,
+    "runner_up_rmse": 38.012270368496914,
+    "report_image": "page-142-image-0.jpg",
+    "caption_text": " \n142 \n \nFigure D.21 Specimen B2 after test. \n \nTable D.8 Spalling measurements on specimen B2. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0     0 6 4 4 8 4 0 \n 1/5 1 18 48 40 26 15 3 \n 2/5 1 22 32 31 23 17 4 \n 3/5 0 21 34 29 26 28 4 \n 4/5 0 31 37 28 29 26 0 \n1     0 8 15 20 10 5 0 \n                \nMean all  16 mm           \nMean inner 28 mm           \nMax in \ndiagram 48 mm           \n                \nMax \nmeasured  52 mm           \n  "
+  },
+  {
+    "library_id": "0591",
+    "archive_filename": "RILEMSpallingLibrary_Sample0591.jpg.png",
+    "report_page": 145,
+    "rmse_64px": 0.6850690924704845,
+    "runner_up_rmse": 25.978672768293674,
+    "report_image": "page-145-image-0.jpg",
+    "caption_text": " \n145 \nSpecimen C1\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nC1 b\nC1 a\nC1 b\nC1 a\nC1 bm\nC1 am\n \nFigure D.25 Change in load level in post stressing bars on two depths, specimen C1.  \n \nFigure D.26 Specimen C1 after test. \n "
+  },
+  {
+    "library_id": "0592",
+    "archive_filename": "RILEMSpallingLibrary_Sample0592.jpg.png",
+    "report_page": 149,
+    "rmse_64px": 0.8306271162501258,
+    "runner_up_rmse": 25.88719865177494,
+    "report_image": "page-149-image-0.jpg",
+    "caption_text": " \n149 \nSpecimen C2\nPressure\n0\n0,1\n0,2\n0,3\n0,4\n0,5\n0,6\n0,7\n0,8\n0,9\n1\n0 1 02 03 04 05 06 0\nTime [min]\nPressure [MPa]\nC2 20 mm s\nC2 15 mm s\nC2 10 mm s\nC2 5 mm s\n \nFigure D.31 Measured internal pressure, specimen C2.  \n \nFigure D.32 Specimen C2 after test. \n "
+  },
+  {
+    "library_id": "0593",
+    "archive_filename": "RILEMSpallingLibrary_Sample0593.jpg.png",
+    "report_page": 153,
+    "rmse_64px": 0.4542013079296448,
+    "runner_up_rmse": 27.267193424325566,
+    "report_image": "page-153-image-0.jpg",
+    "caption_text": " \n153 \nSpecimen D1\nPressure\n0\n0,1\n0,2\n0,3\n0,4\n0,5\n0,6\n0,7\n0,8\n0,9\n1\n0 1 02 03 04 05 06 0\nTime [min]\nPressure [MN]\nD1 20 mm s\n \nFigure D.37 Measured internal pressure, specimen D1.  \n \nFigure D.38 Specimen D1 after test. \n "
+  },
+  {
+    "library_id": "0594",
+    "archive_filename": "RILEMSpallingLibrary_Sample0594.jpg.png",
+    "report_page": 157,
+    "rmse_64px": 1.145857007331194,
+    "runner_up_rmse": 30.1161407486708,
+    "report_image": "page-157-image-0.jpg",
+    "caption_text": " \n157 \n \nFigure D.43 Specimen D2 after test. \n \nTable D.16 Spalling measurements on specimen D2. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0     0 0 10 6 4 4 0 \n 1/5 0 43 49 40 32 28 7 \n 2/5 12 53 67 70 64 49 6 \n 3/5 7 54 73 85 82 59 26 \n 4/5 8 47 53 55 58 44 16 \n1     16 15 17 16 24 8 0 \n                \nMean all  31,11905 mm           \nMean inner 55,25 mm           \nMax in \ndiagram 85 mm           \n                \nMax \nmeasured  85 mm           \n \n "
+  },
+  {
+    "library_id": "0595",
+    "archive_filename": "RILEMSpallingLibrary_Sample0595.jpg.png",
+    "report_page": 160,
+    "rmse_64px": 0.7889206761983953,
+    "runner_up_rmse": 28.896401757056335,
+    "report_image": "page-160-image-0.jpg",
+    "caption_text": " \n160 \nSpecimen E2\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nE2 a\nE2 b\nE2 a\nE2 b\nE2 am\nE2 bm\n \nFigure D.47 Change in load level in post stressing bars on two depths, specimen E2.  \n \nFigure D.48 Specimen E2 after test. \n "
+  },
+  {
+    "library_id": "0596",
+    "archive_filename": "RILEMSpallingLibrary_Sample0596.jpg.png",
+    "report_page": 164,
+    "rmse_64px": 0.993140536379419,
+    "runner_up_rmse": 52.541038338002195,
+    "report_image": "page-164-image-0.jpg",
+    "caption_text": " \n164 \nSpecimen E4\nPressure\n0\n0,1\n0,2\n0,3\n0,4\n0,5\n0,6\n0,7\n0,8\n0,9\n1\n0 1 02 03 04 05 06 0\nTime [min]\nPressure [MPa]\nE4 20 mm s\n \nFigure D.53 Measured internal pressure, specimen E4.  \n \nFigure D.54 Specimen E4 after test. \n "
+  },
+  {
+    "library_id": "0597",
+    "archive_filename": "RILEMSpallingLibrary_Sample0597.jpg.png",
+    "report_page": 168,
+    "rmse_64px": 0.5002440810494413,
+    "runner_up_rmse": 28.375391482706895,
+    "report_image": "page-168-image-0.jpg",
+    "caption_text": " \n168 \n \n  \nFigure D.59 Specimen F2 after test. \n \nTable D.22 Spalling measurements on specimen F2. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             "
+  },
+  {
+    "library_id": "0598",
+    "archive_filename": "RILEMSpallingLibrary_Sample0598.jpg.png",
+    "report_page": 171,
+    "rmse_64px": 0.4548279780129333,
+    "runner_up_rmse": 29.228882211582118,
+    "report_image": "page-171-image-0.jpg",
+    "caption_text": " \n171 \nSpecimen F5\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nF5 b\nF5 a\nF5 b\nF5 a\nF5 bm\nF5 am\n \nFigure D.63 Change in load level in post stressing bars on two depths, specimen F5. \n  \nFigure D.64 Specimen F5 after test. \n "
+  },
+  {
+    "library_id": "0599",
+    "archive_filename": "RILEMSpallingLibrary_Sample0599.jpg.png",
+    "report_page": 175,
+    "rmse_64px": 0.9577245575451222,
+    "runner_up_rmse": 21.855525185174383,
+    "report_image": "page-175-image-0.jpg",
+    "caption_text": " \n175 \n  \nFigure D.69 Specimen G1 after test. \n \nTable D.26 Spalling measurements on specimen G1. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             "
+  },
+  {
+    "library_id": "0600",
+    "archive_filename": "RILEMSpallingLibrary_Sample0600.jpg.png",
+    "report_page": 178,
+    "rmse_64px": 0.9917875670348968,
+    "runner_up_rmse": 27.00398432214834,
+    "report_image": "page-178-image-0.jpg",
+    "caption_text": " \n178 \nSpecimen G2\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nG2 a\nG2 b\nG2 a\nG2 b\nG2 am\nG2 bm\n \nFigure D.73 Change in load level in post stressing bars on two depths, specimen G2. \n  \nFigure D.74 Specimen G2 after test. \n "
+  },
+  {
+    "library_id": "0601",
+    "archive_filename": "RILEMSpallingLibrary_Sample0601.jpg.png",
+    "report_page": 182,
+    "rmse_64px": 0.858948757930297,
+    "runner_up_rmse": 33.00629896677867,
+    "report_image": "page-182-image-0.jpg",
+    "caption_text": " \n182 \n  \nFigure D.78 Specimen H1 after test. \n \nTable D.30 Spalling measurements on specimen H1. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0     0 0 0 0 0 0 0 \n 1/5 0 0 2 8 7 0 0 \n 2/5 5 17 15 21 14 6 0 \n 3/5 4 11 19 27 23 20 0 \n 4/5 0 12 17 26 19 15 0 \n1     0 21 10 4 8 8 0 \n                \nMean all  8,071429 mm           \nMean inner 13,95 mm           \nMax in \ndiagram 27 mm           \n                \nMax \nmeasured  32 mm           "
+  },
+  {
+    "library_id": "0602",
+    "archive_filename": "RILEMSpallingLibrary_Sample0602.jpg.png",
+    "report_page": 185,
+    "rmse_64px": 0.8658844376560881,
+    "runner_up_rmse": 29.446597972625945,
+    "report_image": "page-185-image-0.jpg",
+    "caption_text": " \n185 \nSpecimen H2\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nH2 b\nH2 a\nH2 a\nH2 b\nH2 bm\nH2 am\n \nFigure D.82 Change in load level in post stressing bars on two depths, specimen H2. \n  \nFigure D.83 Specimen H2 after test. \n "
+  },
+  {
+    "library_id": "0603",
+    "archive_filename": "RILEMSpallingLibrary_Sample0603.jpg.png",
+    "report_page": 189,
+    "rmse_64px": 0.9184700537215862,
+    "runner_up_rmse": 31.51807284742557,
+    "report_image": "page-189-image-0.jpg",
+    "caption_text": " \n189 \n \nFigure D.88 Specimen I5 after test. \n \nTable D.33 Spalling measurements on specimen I5. \n \n \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             \n \n "
+  },
+  {
+    "library_id": "0604",
+    "archive_filename": "RILEMSpallingLibrary_Sample0604.jpg.png",
+    "report_page": 193,
+    "rmse_64px": 1.11175653997027,
+    "runner_up_rmse": 35.52179861836015,
+    "report_image": "page-193-image-0.jpg",
+    "caption_text": " \n193 \n \nFigure D.94 Specimen I6 after test. \n \nTable D.35 Spalling measurements on specimen I6. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             "
+  },
+  {
+    "library_id": "0605",
+    "archive_filename": "RILEMSpallingLibrary_Sample0605.jpg.png",
+    "report_page": 196,
+    "rmse_64px": 1.1149726734319545,
+    "runner_up_rmse": 29.23396439895155,
+    "report_image": "page-196-image-0.jpg",
+    "caption_text": " \n196 \nSpecimen J1\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nJ1 a\nJ1 b\nJ1 a\nJ1 b\nJ1 am\nJ1 bm\n \nFigure D.98 Change in load level in post stressing bars on two depths, specimen J1.  \n \nFigure D.99 Specimen J1 after test. \n "
+  },
+  {
+    "library_id": "0606",
+    "archive_filename": "RILEMSpallingLibrary_Sample0606.jpg.png",
+    "report_page": 200,
+    "rmse_64px": 1.0668568759444728,
+    "runner_up_rmse": 27.517877120118055,
+    "report_image": "page-200-image-0.jpg",
+    "caption_text": " \n200 \nSpecimen J2\nPressure\n0\n0,1\n0,2\n0,3\n0,4\n0,5\n0,6\n0,7\n0,8\n0,9\n1\n0 1 02 03 04 05 06 0\nTime [min]\nPressure [MPa]\nJ2 5mm s\n  \nFigure D.104 Measured internal pressure, specimen J2.  \n \nFigure D.105 Specimen J2 after test. \n "
+  },
+  {
+    "library_id": "0607",
+    "archive_filename": "RILEMSpallingLibrary_Sample0607.jpg.png",
+    "report_page": 204,
+    "rmse_64px": 0.751246793531704,
+    "runner_up_rmse": 27.030635831173118,
+    "report_image": "page-204-image-0.jpg",
+    "caption_text": " \n204 \n \nFigure D.110 Specimen K1 after test. \n \nTable D.41 Spalling measurements on specimen K1. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             "
+  },
+  {
+    "library_id": "0608",
+    "archive_filename": "RILEMSpallingLibrary_Sample0608.jpg.png",
+    "report_page": 207,
+    "rmse_64px": 0.7501627427598627,
+    "runner_up_rmse": 22.447845369182986,
+    "report_image": "page-207-image-0.jpg",
+    "caption_text": " \n207 \nSpecimen K2\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nK2 b\nK2 a\nK2 a\nK2 b\nK2 bm\nK2 am\n \nFigure B114 Change in load level in post stressing bars on two depths, specimen K2. \n  \nFigure B115 Specimen K2 after test. \n "
+  },
+  {
+    "library_id": "0609",
+    "archive_filename": "RILEMSpallingLibrary_Sample0609.jpg.png",
+    "report_page": 211,
+    "rmse_64px": 0.44979017098716895,
+    "runner_up_rmse": 25.296419789501176,
+    "report_image": "page-211-image-0.jpg",
+    "caption_text": " \n211 \n \nFigure B120 Specimen L1 after test. \n \nTable D.45 Spalling measurements on specimen L1. \n \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             \n "
+  },
+  {
+    "library_id": "0610",
+    "archive_filename": "RILEMSpallingLibrary_Sample0610.jpg.png",
+    "report_page": 214,
+    "rmse_64px": 0.49624239078968924,
+    "runner_up_rmse": 21.850980116032552,
+    "report_image": "page-214-image-0.jpg",
+    "caption_text": " \n214 \nSpecimen L2\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nL2 b\nL2 a\nL2 a\nL2 b\nL2 bm\nL2 am\n \nFigure D.124 Change in load level in post stressing bars on two depths, specimen \nL2.  \n \nFigure D.125 Specimen L2 after test. \n "
+  },
+  {
+    "library_id": "0611",
+    "archive_filename": "RILEMSpallingLibrary_Sample0611.jpg.png",
+    "report_page": 218,
+    "rmse_64px": 0.4841229182759271,
+    "runner_up_rmse": 24.823232486800546,
+    "report_image": "page-218-image-0.jpg",
+    "caption_text": " \n218 \nSpecimen M1\nPressure\n0\n0,1\n0,2\n0,3\n0,4\n0,5\n0,6\n0,7\n0,8\n0,9\n1\n0 1 02 03 04 05 06 0\nTime [min]\nPressure [MPa]\nM1 10 mm s\nM1 5 mm s\n \nFigure D.130 Measured internal pressure, specimen M1.  \n \nFigure D.131 Specimen M1 after test. \n "
+  },
+  {
+    "library_id": "0612",
+    "archive_filename": "RILEMSpallingLibrary_Sample0612.jpg.png",
+    "report_page": 222,
+    "rmse_64px": 0.9745291330945423,
+    "runner_up_rmse": 27.89151200737048,
+    "report_image": "page-222-image-0.jpg",
+    "caption_text": " \n222 \n \nFigure D.136 Specimen M2 after test. \n \nTable D.51 Spalling measurements on specimen M2. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             "
+  },
+  {
+    "library_id": "0613",
+    "archive_filename": "RILEMSpallingLibrary_Sample0613.jpg.png",
+    "report_page": 225,
+    "rmse_64px": 0.717333295819779,
+    "runner_up_rmse": 24.37724181731378,
+    "report_image": "page-225-image-0.jpg",
+    "caption_text": " \n225 \nSpecimen N2\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nN2 a\nN2 b\nN2 a\nN2 b\nN2 am\nN2 bm\n \nFigure D.140 Change in load level in post stressing bars on two depths, specimen \nN2.  \n \nFigure D.141 Specimen N2 after test. \n "
+  },
+  {
+    "library_id": "0614",
+    "archive_filename": "RILEMSpallingLibrary_Sample0614.jpg.png",
+    "report_page": 229,
+    "rmse_64px": 0.8570043058283507,
+    "runner_up_rmse": 25.518083929281897,
+    "report_image": "page-229-image-0.jpg",
+    "caption_text": " \n229 \nSpecimen N5\nPressure\n0\n0,1\n0,2\n0,3\n0,4\n0,5\n0,6\n0,7\n0,8\n0,9\n1\n0 1 02 03 04 05 06 0\nTime [min]\nPrerssure [MPa]\nN5 20 mm s\nN5 5 mm s\n \nFigure D.146 Measured internal pressure, specimen N5.  \n \nFigure D.147 Specimen N5 after test. \n "
+  },
+  {
+    "library_id": "0615",
+    "archive_filename": "RILEMSpallingLibrary_Sample0615.jpg.png",
+    "report_page": 233,
+    "rmse_64px": 1.1781084216340192,
+    "runner_up_rmse": 35.24100662831701,
+    "report_image": "page-233-image-0.jpg",
+    "caption_text": " \n233 \n \nFigure D.152 Specimen O1 after test. \n \nTable D.57 Spalling measurements on specimen O1. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             "
+  },
+  {
+    "library_id": "0616",
+    "archive_filename": "RILEMSpallingLibrary_Sample0616.jpg.png",
+    "report_page": 236,
+    "rmse_64px": 0.4655271149908098,
+    "runner_up_rmse": 23.435855845108545,
+    "report_image": "page-236-image-0.jpg",
+    "caption_text": " \n236 \nSpecimen O2\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nO2 b\nO2 a\nO2 a\nO2 b\nO2 bm\nO2 am\n \nFigure D.156 Change in load level in post stressing bars on two depths, specimen \nO2.  \n \nFigure D.157 Specimen O2 after test. \n "
+  },
+  {
+    "library_id": "0617",
+    "archive_filename": "RILEMSpallingLibrary_Sample0617.jpg.png",
+    "report_page": 240,
+    "rmse_64px": 1.2637589123490551,
+    "runner_up_rmse": 34.804681946782196,
+    "report_image": "page-240-image-0.jpg",
+    "caption_text": " \n240 \n \nFigure D.162 Specimen P1 after test. \n \nTable D.61 Spalling measurements on specimen P1. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             \n "
+  },
+  {
+    "library_id": "0618",
+    "archive_filename": "RILEMSpallingLibrary_Sample0618.jpg.png",
+    "report_page": 243,
+    "rmse_64px": 0.5637284040578997,
+    "runner_up_rmse": 35.891996781214445,
+    "report_image": "page-243-image-0.jpg",
+    "caption_text": " \n243 \nSpecimen P2\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nP2 a\nP2 b\nP2 a\nP2 b\nP2 am\nP2 bm\n \nFigure D.166 Change in load level in post stressing bars on two depths, specimen \nP2.  \n \nFigure D.167 Specimen P2 after test. \n "
+  },
+  {
+    "library_id": "0619",
+    "archive_filename": "RILEMSpallingLibrary_Sample0619.jpg.png",
+    "report_page": 247,
+    "rmse_64px": 1.1304483232144376,
+    "runner_up_rmse": 29.98860324973125,
+    "report_image": "page-247-image-0.jpg",
+    "caption_text": " \n247 \nSpecimen Q1\nPressure\n0\n0,1\n0,2\n0,3\n0,4\n0,5\n0,6\n0,7\n0,8\n0,9\n1\n0 1 02 03 04 05 06 0\nTime [min]\nPressure [MPa]\nQ1 5 mm s\nQ1 10 mm s\nQ1 20 mm s\n \nFigure D.172 Measured internal pressure, specimen Q1.  \n \nFigure D.173 Specimen Q1 after test. \n "
+  },
+  {
+    "library_id": "0620",
+    "archive_filename": "RILEMSpallingLibrary_Sample0620.jpg.png",
+    "report_page": 251,
+    "rmse_64px": 1.2103409148699937,
+    "runner_up_rmse": 31.854624819574212,
+    "report_image": "page-251-image-0.jpg",
+    "caption_text": " \n251 \n \nFigure D.178 Specimen Q2 after test. \n \nTable D.67 Spalling measurements on specimen Q2. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             "
+  },
+  {
+    "library_id": "0621",
+    "archive_filename": "RILEMSpallingLibrary_Sample0621.jpg.png",
+    "report_page": 255,
+    "rmse_64px": 0.7413235102672786,
+    "runner_up_rmse": 26.705660475492675,
+    "report_image": "page-255-image-0.jpg",
+    "caption_text": " \n255 \n \nFigure D.184 Specimen R1 after test. \n \nTable D.69 Spalling measurements on specimen R1. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             "
+  },
+  {
+    "library_id": "0622",
+    "archive_filename": "RILEMSpallingLibrary_Sample0622.jpg.png",
+    "report_page": 258,
+    "rmse_64px": 0.7429683392480463,
+    "runner_up_rmse": 24.063316747502306,
+    "report_image": "page-258-image-0.jpg",
+    "caption_text": " \n258 \nSpecimen R2\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nR2 b\nR2 a\nR2 a\nR2 b\nR2 bm\nR2 am\n \nFigure D.188 Change in load level in post stressing bars on two depths, specimen \nR1.  \n \nFigure D.189 Specimen R1 after test. \n "
+  },
+  {
+    "library_id": "0623",
+    "archive_filename": "RILEMSpallingLibrary_Sample0623.jpg.png",
+    "report_page": 262,
+    "rmse_64px": 0.5148352537867494,
+    "runner_up_rmse": 30.778654977330337,
+    "report_image": "page-262-image-0.jpg",
+    "caption_text": " \n262 \n \nFigure D.194 Specimen S1 after test. \n \nTable D.73 Spalling measurements on specimen S1. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             "
+  },
+  {
+    "library_id": "0624",
+    "archive_filename": "RILEMSpallingLibrary_Sample0624.jpg.png",
+    "report_page": 265,
+    "rmse_64px": 0.4793930624584938,
+    "runner_up_rmse": 30.547557004321828,
+    "report_image": "page-265-image-0.jpg",
+    "caption_text": " \n265 \nSpecimen S2\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nS2 b\nS2 a\nS2 a\nS2 b\nS2 bm\nS2 am\n \nFigure D.198 Change in load level in post stressing bars on two depths, specimen \nS2.  \n \nFigure D.199 Specimen S2 after test. \n "
+  },
+  {
+    "library_id": "0625",
+    "archive_filename": "RILEMSpallingLibrary_Sample0625.jpg.png",
+    "report_page": 269,
+    "rmse_64px": 0.9004393458889943,
+    "runner_up_rmse": 24.018244272692133,
+    "report_image": "page-269-image-0.jpg",
+    "caption_text": " \n269 \n \nFigure D.204 Specimen T1 after test. \n \nTable D.77 Spalling measurements on specimen T1. \nPosition 0      1/6  1/3  1/2  2/3  5/6 1     \n0                   \n 1/5               \n 2/5     \nno \nspalling         \n 3/5               \n 4/5               \n1                   \n                \nMean all  0             \nMean inner 0             \nMax in \ndiagram 0             \n                \nMax \nmeasured  0             "
+  },
+  {
+    "library_id": "0626",
+    "archive_filename": "RILEMSpallingLibrary_Sample0626.jpg.png",
+    "report_page": 272,
+    "rmse_64px": 0.9872230624332071,
+    "runner_up_rmse": 26.672797960500255,
+    "report_image": "page-272-image-0.jpg",
+    "caption_text": " \n272 \nSpecimen T2\nChange in load level\n0\n20\n40\n60\n80\n100\n120\n0 1 02 03 04 05 06 0\nTime [min]\nChange [%]\nT2 b\nT2 a\nT2 a\nT2 b\nT2 bm\nT2 am\n \nFigure D.208 Change in load level in post stressing bars on two depths, specimen \nT2.  \n \nFigure D.209 Specimen T2 after test. \n "
+  }
+]

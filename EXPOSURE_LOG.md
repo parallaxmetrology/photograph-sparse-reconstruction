@@ -1,0 +1,7 @@
+# Exposure log: which data have been seen, and how
+- FSRI gypsum, 21 walls, 7 fire types x 3 repeats: all outcomes and photographs exposed since 30 Nov 2026 to the reproduction, the reliability warning (v1 to v10), nested fits, joint/donor/flip controls (v11), the gamma candidate and the layout rehearsal (v12/v13). Candidate criteria were set after seeing D and E on these walls. Not independent.
+- Swedish small slabs (8 registrable, 5 mixes): outcomes seen in development (sampling study, nested, joint, gamma). Not independent-fire validation.
+- RILEM concrete library: development campaigns opened in a 1 Dec pilot; held-out campaigns unopened. Not used by the candidate.
+- Maryland, Mealy/Gottuk, Kozhumal, Dong: no photographs-with-outcomes opened for the candidate. Maryland data not obtained.
+- Codex reports (warning mechanism, review, same-type swaps, out-of-fit correction) read and reproduced; no external messages sent.
+- 3 Dec 2026: Q2 decision rule tightened and its unit fixed at run groups (docs/PROTOCOL_v4_1_ADDENDUM_2.md; also training regimes, verdict and tie rules), after the FSRI development outcomes had been seen and before any independent outcome. The thresholds are not tuned to make the development data fail. Reference checks on 3 Dec confirmed the RILEM spalling library (Zenodo 10.5281/zenodo.22641358) and the Dong et al. record (Zenodo 10.5281/zenodo.21948319) as existing records; their data were not opened.

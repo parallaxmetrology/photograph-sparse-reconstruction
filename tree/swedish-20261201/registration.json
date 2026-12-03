@@ -1,0 +1,15 @@
+{
+ "_note": "Heated-opening corners (TL, TR, BR, BL in photograph pixels of the original archive image) annotated by eye from the photographs, using only visible geometry (recess edge, specimen edges). No depth value was consulted. class V = recess edge clearly visible; I = inferred from face outline and partly visible rim. sd_frac = assumed corner position error as a fraction of the opening extent (used for jitter sensitivity only). masks = rectangles (x0,y0,x1,y1) of handwritten labels, bars, chalk marks and borders excluded from features.",
+ "orientation_declared_primary": "table row 0 = top of photograph, column 0 = left (as printed). Source geometry does not establish it; sensitivity over flips is reported.",
+ "slabs": {
+  "A5": {"library_id": 588, "class": "I", "sd_frac": 0.06, "corners": [[110,95],[940,100],[905,735],[195,745]], "masks": [[885,90,995,145],[340,195,690,255],[380,420,665,500]]},
+  "B1": {"library_id": 589, "class": "I", "sd_frac": 0.06, "corners": [[205,100],[940,100],[890,712],[215,715]], "masks": [[155,480,210,600]]},
+  "B2": {"library_id": 590, "class": "V", "sd_frac": 0.03, "corners": [[195,100],[975,100],[975,775],[200,775]], "masks": [[130,80,230,125]]},
+  "C1": {"library_id": 591, "class": "I", "sd_frac": 0.06, "corners": [[100,38],[1095,38],[1075,815],[115,815]], "masks": [[1020,40,1095,100]]},
+  "C2": {"library_id": 592, "class": "V", "sd_frac": 0.03, "corners": [[105,100],[1000,100],[1000,790],[110,790]], "masks": [[100,55,190,115]]},
+  "D1": {"library_id": 593, "class": "I", "sd_frac": 0.06, "corners": [[68,30],[402,27],[395,325],[80,322]], "masks": [[50,140,85,175]]},
+  "D2": {"library_id": 594, "class": "V", "sd_frac": 0.03, "corners": [[205,62],[1095,62],[1095,800],[205,805]], "masks": [[160,25,250,95],[525,635,810,690],[595,255,710,540]]},
+  "H1": {"library_id": 601, "class": "V", "sd_frac": 0.03, "corners": [[190,108],[1000,110],[1000,808],[200,808]], "masks": [[130,55,200,100]]}
+ },
+ "A2": {"library_id": 587, "rule": "photograph shows two pieces split after the fire test and offset; one planar transform cannot register both; excluded from the image-guided arm before any scoring (kept in non-image arms)."}
+}

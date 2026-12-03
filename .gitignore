@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+reproduction_output.txt
+tree/wall-test/data/
+tree/*/fsri_raw.pkl

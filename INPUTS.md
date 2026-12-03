@@ -1,0 +1,3 @@
+# Input provenance
+FSRI wall dataset, Zenodo 10.5281/zenodo.10543089 (CC BY 4.0), MAIN record: GENERAL.zip md5 b0bc95d11e5b8b8958889a654968e1d5, DAMAGE.zip md5 4e7f034bdffa61bdae462c8d42a8ebca. Used: data_mass.xlsx (11 x 5 mass-loss pieces per gypsum wall, 21 walls) and the cropped no-grid photographs (DAMAGE/*_GWB_*_nogrid_crop.jpg) for features (tree/sampling-20261201/features.npz is the cached result of sampling-20261201/src/features.py).
+Swedish small slabs: registration.json (ours) from swedish-20261201; the depth grids (small-slab-grids.json) were tabulated from SP Report 2008:52 and are not included (see README.md and LICENSES.md); RILEM-derived photograph inventory in rilem-20261201, not copied.

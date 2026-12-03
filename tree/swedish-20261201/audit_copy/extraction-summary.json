@@ -1,0 +1,31 @@
+{
+  "report_sha256": "079b2c4c1822530e82309210b24bc33f76f6ddbf7cfcaed0ec0fdbd9263ca9b9",
+  "report_pages": 286,
+  "matched_images": 54,
+  "unique_matched_ids": 54,
+  "small_slab_tables": 40,
+  "explicit_42_point_grids": 9,
+  "embedded_attachment_names": [],
+  "image_match_rmse_range_0_to_255": [
+    0.44979017098716895,
+    3.725047189298412
+  ],
+  "minimum_runner_up_rmse": 21.850980116032552,
+  "complete_nonzero_grid_values": 378,
+  "large_slab_appendix": {
+    "report_pages": [
+      80,
+      126
+    ],
+    "photographs": 14,
+    "summary_tables": 14,
+    "spalling_charts": 14,
+    "numeric_spatial_arrays_found": 0,
+    "furnace_runs": 2,
+    "vector_artwork_verified_page": 83,
+    "recoverability": "No raw 528-point arrays recovered. Vector chart digitization may be possible but has not been validated."
+  },
+  "registration": "Specimen identity verified. Heated-opening image corners and table-to-photo axis direction remain to be established.",
+  "source_caption_correction": "R2 source captions erroneously say R1 on pp256-259. Resolved using section/test record, chart titles and handwritten specimen label. Original wording preserved separately.",
+  "exposure_log": "62 Swedish archive photographs inspected in contact sheets (54 Jansson, 8 McNamee); source photos, tables and charts inspected for provenance. No sampling rule trained, tuned or scored. Only Jansson image-to-report linkage is audited here."
+}

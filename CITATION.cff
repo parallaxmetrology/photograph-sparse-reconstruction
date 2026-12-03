@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this bundle, please cite it. Code: MIT; manuscripts, protocol, documentation and figures: CC BY 4.0; third-party material as in LICENSES.md."
+title: "Frozen candidate for photograph-assisted sparse reconstruction (D, E, C) with same-model diagnostic"
+authors:
+  - family-names: "Parrish"
+    given-names: "Russell"
+version: "v1"
+repository-code: "https://github.com/parallaxmetrology/photograph-sparse-reconstruction"
+url: "https://github.com/parallaxmetrology/photograph-sparse-reconstruction"
+abstract: "Frozen candidate (code), development results on public gypsum-wall fire data, a draft preregistration for an independent test, a methods note and a preprint. All current data are development data."
+date-released: 2026-12-03
+license:
+  - MIT
+  - CC-BY-4.0

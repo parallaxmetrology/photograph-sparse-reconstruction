@@ -1,0 +1,81 @@
+{
+  "point_count": 378,
+  "positive_specimens": 9,
+  "mixture_labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "H"
+  ],
+  "grid_vs_measured_max_differences": 7,
+  "checks": [
+    {
+      "specimen": "A2",
+      "count": 42,
+      "mean_rounds_to_csv": true,
+      "max_grid": 81.0,
+      "max_measured": 89.0
+    },
+    {
+      "specimen": "A5",
+      "count": 42,
+      "mean_rounds_to_csv": true,
+      "max_grid": 81.0,
+      "max_measured": 84.0
+    },
+    {
+      "specimen": "B1",
+      "count": 42,
+      "mean_rounds_to_csv": true,
+      "max_grid": 48.0,
+      "max_measured": 50.0
+    },
+    {
+      "specimen": "B2",
+      "count": 42,
+      "mean_rounds_to_csv": true,
+      "max_grid": 48.0,
+      "max_measured": 52.0
+    },
+    {
+      "specimen": "C1",
+      "count": 42,
+      "mean_rounds_to_csv": true,
+      "max_grid": 74.0,
+      "max_measured": 83.0
+    },
+    {
+      "specimen": "C2",
+      "count": 42,
+      "mean_rounds_to_csv": true,
+      "max_grid": 56.0,
+      "max_measured": 56.0
+    },
+    {
+      "specimen": "D1",
+      "count": 42,
+      "mean_rounds_to_csv": true,
+      "max_grid": 47.0,
+      "max_measured": 54.0
+    },
+    {
+      "specimen": "D2",
+      "count": 42,
+      "mean_rounds_to_csv": true,
+      "max_grid": 85.0,
+      "max_measured": 85.0
+    },
+    {
+      "specimen": "H1",
+      "count": 42,
+      "mean_rounds_to_csv": true,
+      "max_grid": 27.0,
+      "max_measured": 32.0
+    }
+  ],
+  "visual_checks": [
+    "Rendered and inspected A2 and H1 table pages; checked C2 against primary-source web table."
+  ],
+  "scope": "Extraction and provenance checks only; no image model fitting or prediction scoring."
+}
